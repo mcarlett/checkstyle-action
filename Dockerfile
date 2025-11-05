@@ -1,4 +1,4 @@
-FROM openjdk:17-alpine
+FROM registry.access.redhat.com/ubi9/openjdk-17-runtime
 
 ENV REVIEWDOG_VERSION=v0.14.0
 
